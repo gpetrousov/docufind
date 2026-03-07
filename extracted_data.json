@@ -1,0 +1,64 @@
+{
+  "code": "",
+  "title": "",
+  "description": "",
+  "fundingSourceCode": "",
+  "subsidyTypeCodes": [],
+  "startOfSubmission": "1970-01-01",
+  "startOfSubmissionText": "",
+  "endOfSubmission": "1970-01-01",
+  "endOfSubmissionText": "",
+  "maxRequestPerAFM": 0,
+  "minFundingAmount": 0,
+  "maxFundingAmount": 0,
+  "companySizeCodes": [],
+  "legalFormCodes": [],
+  "companyTypeCodes": [],
+  "regionCodes": [],
+  "kadCodes": [],
+  "investmentAmounts": [],
+  "supportRates": [],
+  "expenses": [
+    {
+      "expenseId": "MACHINERY_EQUIPMENT_PRODUCTION",
+      "category": "Μηχανήματα και Εξοπλισμός",
+      "subcategory": "Προμήθεια μηχανημάτων και εξοπλισμού για χώρους παραγωγής, αποθήκευσης, διάθεσης προϊόντων και παροχής υπηρεσιών",
+      "description": "Προμήθεια μηχανημάτων και εξοπλισμού για τους χώρους παραγωγής, αποθήκευσης, διάθεσης προϊόντων και χώρους παροχής υπηρεσιών.",
+      "maxAmount": null,
+      "expenseClassCode": "INVESTMENT_EXPENSE"
+    },
+    {
+      "expenseId": "MACHINERY_EQUIPMENT_ESSENTIAL",
+      "category": "Μηχανήματα και Εξοπλισμός",
+      "subcategory": "Προμήθεια εξοπλισμού απαραίτητου για την άσκηση της δραστηριότητας της επένδυσης",
+      "description": "Προμήθεια εξοπλισμού που είναι απαραίτητος για την άσκηση της δραστηριότητα της επένδυσης.",
+      "maxAmount": null,
+      "expenseClassCode": "INVESTMENT_EXPENSE"
+    },
+    {
+      "expenseId": "MACHINERY_EQUIPMENT_AUTOMATION",
+      "category": "Μηχανήματα και Εξοπλισμός",
+      "subcategory": "Προμήθεια συστημάτων αυτόματης σήμανσης, ιχνηλασιμότητας, κοστολόγησης και τιμολόγησης προϊόντων – εκσυγχρονισμού της εφοδιαστικής αλυσίδας",
+      "description": "Προμήθεια συστημάτων αυτόματης σήμανσης, ιχνηλασιμότητας, κοστολόγησης και τιμολόγησης προϊόντων – εκσυγχρονισμού της εφοδιαστικής αλυσίδας.",
+      "maxAmount": null,
+      "expenseClassCode": "INVESTMENT_EXPENSE"
+    },
+    {
+      "expenseId": "MACHINERY_EQUIPMENT_LIFTING",
+      "category": "Μηχανήματα και Εξοπλισμός",
+      "subcategory": "Προμήθεια μηχανημάτων έργου, ηλεκτροκίνητων ή μηχανοκίνητων ανυψωτικών, περονοφόρων παντός τύπου",
+      "description": "Προμήθεια μηχανημάτων έργου, ηλεκτροκίνητων ή μηχανοκίνητων ανυψωτικών, περονοφόρων παντός τύπου όπως τύπου ΚΛΑΡΚ.",
+      "maxAmount": null,
+      "expenseClassCode": "INVESTMENT_EXPENSE"
+    },
+    {
+      "expenseId": "MACHINERY_EQUIPMENT_LABORATORY",
+      "category": "Μηχανήματα και Εξοπλισμός",
+      "subcategory": "Προμήθεια εξοπλισμού για εργαστηριακές μετρήσεις, δοκιμές και αναλύσεις (μη ερευνητικούς σκοπούς)",
+      "description": "Προμήθεια εξοπλισμού που προορίζεται για εργαστηριακές μετρήσεις, δοκιμές και αναλύσεις, με την προϋπόθεση ότι ο εξοπλισμός αυτός δεν χρησιμοποιείται για ερευνητικούς σκοπούς.",
+      "maxAmount": null,
+      "expenseClassCode": "INVESTMENT_EXPENSE"
+    }
+  ],
+  "laws": []
+}
