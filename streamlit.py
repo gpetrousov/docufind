@@ -153,7 +153,7 @@ if uploaded_file is not None:
                 # Run the command exactly as you provided
                 # subprocess.run is synchronous and will wait until finished
                 result = subprocess.run([
-                    "python", "espa_extractor_gemini_pdf.py",
+                    "python", "extractor.py",
                     "--input", input_filename,
                     "--output", output_filename
                 ], capture_output=True, text=True)
