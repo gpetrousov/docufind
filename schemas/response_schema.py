@@ -95,12 +95,6 @@ RESPONSE_SCHEMA = {
                 "enum": VALID_REGIONS
             }
         },
-        "kadCodes": {
-            "type": "array",
-            "items": {
-                "type": "string"
-            }
-        },
         "investmentAmounts": {
             "type": "array",
             "items": {
@@ -187,42 +181,7 @@ RESPONSE_SCHEMA = {
                 ]
             }
         },
-        "expenses": {
-            "type": "array",
-            "items": {
-                "type": "object",
-                "properties": {
-                    "expenseId": {
-                        "type": "string"
-                    },
-                    "category": {
-                        "type": "string"
-                    },
-                    "subcategory": {
-                        "type": "string"
-                    },
-                    "description": {
-                        "type": "string",
-                        "nullable": True
-                    },
-                    "maxAmount": {
-                        "type": "number",
-                        "nullable": True
-                    },
-                    "expenseClassCode": {
-                        "type": "string"
-                    }
-                },
-                "required": [
-                    "expenseId",
-                    "category",
-                    "subcategory",
-                    "description",
-                    "maxAmount",
-                    "expenseClassCode"
-                ]
-            }
-        },
+
         "laws": {
             "type": "array",
             "items": {
@@ -255,10 +214,8 @@ RESPONSE_SCHEMA = {
         "legalFormCodes",
         "companyTypeCodes",
         "regionCodes",
-        "kadCodes",
         "investmentAmounts",
         "supportRates",
-        "expenses",
         "laws"
     ]
 }

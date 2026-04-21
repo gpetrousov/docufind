@@ -5,7 +5,7 @@ import time
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
-from response_schema import RESPONSE_SCHEMA, VALID_REGIONS
+from schemas.response_schema import RESPONSE_SCHEMA, VALID_REGIONS
 
 def _normalize_region(region: str) -> str:
     """Best-effort match a region string to the canonical VALID_REGIONS list."""
@@ -97,33 +97,10 @@ def analyze_espa_call_pdf(pdf_path: str, output_path: str):
         print(f"Failed to upload the file: {e}")
         return
 
-    # Add extra prompt instructions to ignore lengthy legal preambles since we
-    # cannot heuristically trim the binary PDF file before passing it in.
-    system_instruction = (
-        "You are an expert grant writer and data analyst specializing in Greek funding proposals "
-        "and programs (like ESPA). Your task is to extract exact data fields from the provided "
-        "Greek bureaucratic PDF document according to the required schema.\n\n"
-        "Instructions:\n"
-        "- IGNORE any standard legal preambles at the beginning of the document (e.g., text preceding "
-        "keywords like 'Αποφασίζουμε' or 'Προκηρύσσουμε'). Start extracting from the core call text.\n"
-        "- Extract all required fields accurately based strictly on the provided document.\n"
-        "- Read tables and formatting carefully to map investment tiers and expenses accurately.\n"
-        "- If a field is genuinely not mentioned or cannot be inferred with certainty, return null "
-        "or an empty value (e.g., empty string or empty array) based on the schema type.\n"
-        "- Do not invent, hallucinate, or assume information.\n"
-        "- Dates should be formatted as expected (e.g., YYYY-MM-DD) if identifiable.\n"
-        "- For expenses, the expenseClassCode must be the two leftmost digits of the expenseId. "
-        "For example, if expenseId is '02.22', expenseClassCode must be '02'.\n"
-        "- For regionCodes and regionCodeEntities, you MUST use EXACTLY the region names from the "
-        "allowed enum values in the schema. Map any region mentioned in the document to the closest "
-        "matching enum value. Always list regions in alphabetical order.\n"
-        "- Be consistent: if a support rate applies to the same regions as another, use the exact "
-        "same regionCodeEntities list.\n"
-        "- For kadCodes, preserve the EXACT format from the document including ALL dots and digits. "
-        "For example, '10.71.11.01' must remain '10.71.11.01' — do NOT truncate, round, or remove "
-        "any part of the code.\n"
-        "- The output must follow the strictly enforced JSON schema provided."
-    )
+    # Load system prompt from external file for easy editing
+    prompt_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "prompts", "system_prompt.txt")
+    with open(prompt_path, "r", encoding="utf-8") as f:
+        system_instruction = f.read()
     
     print("Initiating Gemini API generation call...")
     try:
@@ -174,25 +151,12 @@ def analyze_espa_call_pdf(pdf_path: str, output_path: str):
                     f.write(raw)
                 raise
 
-        # Post-process: fix expenseClassCodes
-        expense_fixes = 0
-        for expense in data.get("expenses", []):
-            expense_id = expense.get("expenseId", "")
-            expected_class = expense_id[:2] if len(expense_id) >= 2 else expense_id
-            actual_class = expense.get("expenseClassCode", "")
-            if actual_class != expected_class:
-                print(f"  Fixing expenseClassCode: '{actual_class}' -> '{expected_class}' (expenseId: {expense_id})")
-                expense["expenseClassCode"] = expected_class
-                expense_fixes += 1
-
         # Normalize and sort all region code arrays for consistency
         region_fixes = post_process_regions(data)
 
         with open(output_path, 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
             
-        if expense_fixes:
-            print(f"Post-processing: fixed {expense_fixes} expenseClassCode value(s).")
         if region_fixes:
             print(f"Post-processing: normalized/sorted {region_fixes} region code array(s).")
         print(f"Extraction successful! JSON data written to {output_path}")

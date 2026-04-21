@@ -1,0 +1,141 @@
+{
+  "callCode": "16ΚΕ, ΟΠΣ ΑΑ18025",
+  "expenses": [
+    {
+      "expenseId": "02.20",
+      "category": "Δαπάνες Εξοπλισμού, Μεταφορικών Μέσων & Οργάνων",
+      "subcategory": "Μηχανήματα – Εξοπλισμός",
+      "description": "Παραγωγικός και Μηχανολογικός εξοπλισμός",
+      "maxAmount": null,
+      "expenseClassCode": "02"
+    },
+    {
+      "expenseId": "02.05",
+      "category": "Δαπάνες Εξοπλισμού, Μεταφορικών Μέσων & Οργάνων",
+      "subcategory": "Μηχανήματα – Εξοπλισμός",
+      "description": "Εξοπλισμός για την προστασία του Περιβάλλοντος και Εξοικονόμηση Ενέργειας",
+      "maxAmount": null,
+      "expenseClassCode": "02"
+    },
+    {
+      "expenseId": "02.22",
+      "category": "Δαπάνες Εξοπλισμού, Μεταφορικών Μέσων & Οργάνων",
+      "subcategory": "Μηχανήματα – Εξοπλισμός",
+      "description": "Εξοπλισμός κυκλικής οικονομίας",
+      "maxAmount": null,
+      "expenseClassCode": "02"
+    },
+    {
+      "expenseId": "04.18",
+      "category": "Δαπάνες για Παροχή Υπηρεσιών",
+      "subcategory": "Δαπάνες για Παροχή Υπηρεσιών",
+      "description": "Υπηρεσίες προμήθειας/χρήσης Λογισμικού υπό καθεστώς «Software as a Service», «cloud computing» ή άλλο παρεμφερές αυτού",
+      "maxAmount": null,
+      "expenseClassCode": "04"
+    },
+    {
+      "expenseId": "04.24",
+      "category": "Δαπάνες για Παροχή Υπηρεσιών",
+      "subcategory": "Δαπάνες για Παροχή Υπηρεσιών",
+      "description": "Πιστοποίηση και συμμόρφωση προϊόντων σύμφωνα με εθνικά, εναρμονισμένα καθώς και προαιρετικά πρότυπα ευρωπαϊκών χωρών ή /και χωρών εκτός Ε.Ε",
+      "maxAmount": null,
+      "expenseClassCode": "04"
+    },
+    {
+      "expenseId": "04.25",
+      "category": "Δαπάνες για Παροχή Υπηρεσιών",
+      "subcategory": "Δαπάνες για Παροχή Υπηρεσιών",
+      "description": "Πιστοποίηση υπηρεσιών & διαδικασιών σύμφωνα με εθνικά, εναρμονισμένα καθώς και λοιπά ευρωπαϊκά και διεθνή πρότυπα",
+      "maxAmount": 3000,
+      "expenseClassCode": "04"
+    },
+    {
+      "expenseId": "04.26",
+      "category": "Δαπάνες για Παροχή Υπηρεσιών",
+      "subcategory": "Δαπάνες για Παροχή Υπηρεσιών",
+      "description": "Υπηρεσίες Σχεδιασμού Συσκευασίας – Ετικέτας – Branding",
+      "maxAmount": null,
+      "expenseClassCode": "04"
+    },
+    {
+      "expenseId": "04.30",
+      "category": "Δαπάνες για Παροχή Υπηρεσιών",
+      "subcategory": "Δαπάνες για Παροχή Υπηρεσιών",
+      "description": "Πνευματική ιδιοκτησία – Ευρεσιτεχνίες – Μεταφορά τεχνογνωσίας",
+      "maxAmount": null,
+      "expenseClassCode": "04"
+    },
+    {
+      "expenseId": "04.09",
+      "category": "Δαπάνες για Παροχή Υπηρεσιών",
+      "subcategory": "Δαπάνες για Παροχή Υπηρεσιών",
+      "description": "Κόστος συμβουλευτικών υπηρεσιών που παρέχονται από εξωτερικούς συμβούλους",
+      "maxAmount": 25000,
+      "expenseClassCode": "04"
+    },
+    {
+      "expenseId": "04.11",
+      "category": "Δαπάνες για Παροχή Υπηρεσιών",
+      "subcategory": "Συμβουλευτική υποστήριξη για την παρακολούθηση της υλοποίησης του επενδυτικού σχεδίου",
+      "description": null,
+      "maxAmount": 10000,
+      "expenseClassCode": "04"
+    },
+    {
+      "expenseId": "06.05",
+      "category": "Δαπάνες Λογισμικού",
+      "subcategory": "ΛΟΓΙΣΜΙΚΟ",
+      "description": "Κατασκευή ιστοσελίδας, e-shop, mobile εφαρμογών ως πάγια στοιχεία",
+      "maxAmount": null,
+      "expenseClassCode": "06"
+    },
+    {
+      "expenseId": "06.07",
+      "category": "Δαπάνες Λογισμικού",
+      "subcategory": "ΛΟΓΙΣΜΙΚΟ",
+      "description": "Λογισμικό και δικαιώματα χρήσης (licenses) προγραμμάτων λογισμικού",
+      "maxAmount": null,
+      "expenseClassCode": "06"
+    },
+    {
+      "expenseId": "06.09",
+      "category": "Δαπάνες Λογισμικού",
+      "subcategory": "ΛΟΓΙΣΜΙΚΟ",
+      "description": "Προμήθεια εφαρμογών για τη βελτιστοποίηση της παραγωγής, της παροχής υπηρεσιών και των διαδικασιών διοίκησης",
+      "maxAmount": null,
+      "expenseClassCode": "06"
+    },
+    {
+      "expenseId": "07.12",
+      "category": "Δαπάνες Προβολής, Προώθησης & Δικτύωσης",
+      "subcategory": "ΠΡΟΒΟΛΗ, ΠΡΟΩΘΗΣΗ & ΔΙΚΤΥΩΣΗ",
+      "description": "Συμμετοχή σε Επαγγελματικές εκθέσεις ως εκθέτης στο εξωτερικό",
+      "maxAmount": 40000,
+      "expenseClassCode": "07"
+    },
+    {
+      "expenseId": "07.10",
+      "category": "Δαπάνες Προβολής, Προώθησης & Δικτύωσης",
+      "subcategory": "ΠΡΟΒΟΛΗ, ΠΡΟΩΘΗΣΗ & ΔΙΚΤΥΩΣΗ",
+      "description": "Λοιπά έξοδα προβολής - προώθησης και δικτύωσης",
+      "maxAmount": 15000,
+      "expenseClassCode": "07"
+    },
+    {
+      "expenseId": "01.09",
+      "category": "Δαπάνες προσωπικού",
+      "subcategory": "ΔΑΠΑΝΕΣ ΠΡΟΣΩΠΙΚΟΥ",
+      "description": "Πλήρες Μισθολογικό Κόστος Νεοπροσλαμβανόμενου Προσωπικού (1 ΕΜΕ)",
+      "maxAmount": 25000,
+      "expenseClassCode": "01"
+    },
+    {
+      "expenseId": "09.01",
+      "category": "Έμμεσες δαπάνες",
+      "subcategory": "ΈΜΜΕΣΕΣ ΔΑΠΑΝΕΣ",
+      "description": "Έμμεσες δαπάνες",
+      "maxAmount": null,
+      "expenseClassCode": "09"
+    }
+  ]
+}
